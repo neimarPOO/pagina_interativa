@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratório Web | Autocheck</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header id="cabecalho-principal" class="cabecalho">
+        
+        <div class="elemento-aula-item" id="item-titulo-principal">
+            <h1 class="titulo-principal">Meu Primeiro Site</h1>
+            <div class="controles-elemento-item">
+                <button class="botao-linguagem html" data-linguagem="html" data-exercicio="H_CAB_1">html</button>
+                <button class="botao-linguagem css" data-linguagem="css" data-exercicio="C_CAB_1">css</button>
+            </div>
+        </div>
+        
+        <nav class="navegacao">
+            <ul class="lista-menu">
+                <li class="item-menu elemento-aula-item" id="item-menu-inicio">
+                    <a href="#secao-apresentacao">Início</a>
+                    <div class="controles-elemento-item">
+                        <button class="botao-linguagem html" data-linguagem="html" data-exercicio="H_NAV_1">html</button>
+                        <button class="botao-linguagem css" data-linguagem="css" data-exercicio="C_NAV_1">css</button>
+                    </div>
+                </li>
+                <li class="item-menu elemento-aula-item" id="item-menu-recursos">
+                    <a href="#secao-recursos">Recursos</a>
+                    <div class="controles-elemento-item">
+                        <button class="botao-linguagem html" data-linguagem="html" data-exercicio="H_NAV_2">html</button>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="conteudo-principal">
+        
+        <section id="secao-apresentacao" class="secao">
+            
+            <div class="elemento-aula-item" id="item-titulo-apresentacao">
+                <h2 class="titulo-secao">Bem-vindos ao Laboratório!</h2>
+                <div class="controles-elemento-item">
+                    <button class="botao-linguagem css" data-linguagem="css" data-exercicio="C_SEC_1">css</button>
+                </div>
+            </div>
+
+            <div class="elemento-aula-item" id="item-paragrafo-apresentacao">
+                <p class="paragrafo-secao">
+                    Esta página é um ambiente de aprendizado interativo. Clique nos rótulos de linguagem (**html, css, JS**) ao lado de cada elemento para receber um desafio de código.
+                </p>
+                <div class="controles-elemento-item">
+                    <button class="botao-linguagem html" data-linguagem="html" data-exercicio="H_PAR_1">html</button>
+                    <button class="botao-linguagem css" data-linguagem="css" data-exercicio="C_PAR_1">css</button>
+                    <button class="botao-linguagem js" data-linguagem="js" data-exercicio="J_PAR_1">JS</button>
+                </div>
+            </div>
+        </section>
+        
+        <section id="secao-recursos" class="secao fundo-claro">
+            <h2 class="titulo-secao">Recursos Essenciais</h2>
+            
+            <div class="cartoes-container">
+                <article class="cartao" id="card-html">
+                    <div class="controles-elemento-item-card">
+                        <button class="botao-linguagem html" data-linguagem="html" data-exercicio="H_CARD_1">html</button>
+                        <button class="botao-linguagem css" data-linguagem="css" data-exercicio="C_CARD_1">css</button>
+                        <button class="botao-linguagem js" data-linguagem="js" data-exercicio="J_CARD_1">JS</button>
+                    </div>
+                    <h3>HTML</h3>
+                    <p>Estrutura e Esqueleto.</p>
+                </article>
+                
+                <article class="cartao" id="card-css">
+                     <div class="controles-elemento-item-card">
+                        <button class="botao-linguagem html" data-linguagem="html" data-exercicio="H_CARD_2">html</button>
+                        <button class="botao-linguagem css" data-linguagem="css" data-exercicio="C_CARD_2">css</button>
+                        <button class="botao-linguagem js" data-linguagem="js" data-exercicio="J_CARD_2">JS</button>
+                    </div>
+                    <h3>CSS</h3>
+                    <p>Visual e Estilização.</p>
+                </article>
+                
+                <article class="cartao" id="card-js">
+                    <div class="controles-elemento-item-card">
+                        <button class="botao-linguagem html" data-linguagem="html" data-exercicio="H_CARD_3">html</button>
+                        <button class="botao-linguagem css" data-linguagem="css" data-exercicio="C_CARD_3">css</button>
+                        <button class="botao-linguagem js" data-linguagem="js" data-exercicio="J_CARD_3">JS</button>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <p>Interatividade e Lógica.</p>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="secao-footer" class="rodape">
+        <div class="elemento-aula-item" id="item-copyright">
+            <p>&copy; 2025 - Projeto Laboratório.</p>
+            <div class="controles-elemento-item">
+                <button class="botao-linguagem html" data-linguagem="html" data-exercicio="H_ROD_1">html</button>
+                <button class="botao-linguagem css" data-linguagem="css" data-exercicio="C_ROD_1">css</button>
+                <button class="botao-linguagem js" data-linguagem="js" data-exercicio="J_ROD_1">JS</button>
+            </div>
+        </div>
+        
+        <div class="reset-container">
+            <button id="botao-reset" class="botao-reset">🔄 Resetar Progresso da Aula</button>
+        </div>
+    </footer>
+
+    <dialog id="modal-instrucao" class="modal">
+        <div class="modal-conteudo">
+            <span class="botao-fechar" id="fechar-modal">&times;</span>
+            <h3 id="modal-titulo">Desafio de Código</h3>
+            <p id="modal-linguagem-label"></p>
+            <hr>
+            <p id="modal-instrucao-texto">Carregando instruções...</p>
+            <p class="dica-arquivo">Arquivo: <strong id="modal-arquivo"></strong></p>
+            
+            <button id="botao-concluido" class="botao-concluido">Marcar como Concluído</button>
+            
+            <p id="mensagem-autocheck" class="mensagem-autocheck-oculta">Aguardando sua alteração...</p>
+        </div>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+/* Definições de Cores e Estilo Geral */
+:root {
+    --cor-html: #e34c26;
+    --cor-css: #264de4;
+    --cor-js: #f7df1e;
+    --cor-primaria: #4285F4;
+    --cor-secundaria: #34A853;
+    --cor-fundo-claro: #fcfcfc;
+    --cor-fundo-padrao: #ffffff;
+    --cor-texto-escuro: #343a40; 
+    --cor-sucesso: #008000; 
+    --cor-alerta: #ffc107;
+    --fonte-padrao: 'Arial', sans-serif;
+}
+
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fonte-padrao);
+    line-height: 1.6;
+    color: var(--cor-texto-escuro);
+    background-color: var(--cor-fundo-padrao);
+}
+
+/* --- ELEMENTOS DE AULA (Correção de Layout) --- */
+/* Esta regra é a chave para o layout não quebrar: display block com padding e width 100% */
+.elemento-aula-item {
+    position: relative; 
+    display: block; /* Garante que o elemento ocupe a largura total */
+    width: 100%;
+    padding-right: 60px; /* Espaço para os botões */
+    margin-bottom: 15px;
+}
+/* Ajuste fino para elementos de menu que são naturalmente inline */
+.item-menu .elemento-aula-item {
+    display: inline-block;
+}
+
+/* Container dos botões em itens de granularidade */
+.controles-elemento-item {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column; 
+    gap: 3px;
+    padding: 3px;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 4px;
+    z-index: 5;
+}
+
+/* Rótulos de linguagem */
+.botao-linguagem {
+    padding: 3px 6px; 
+    font-size: 0.7rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    text-transform: uppercase;
+    line-height: 1; 
+}
+.botao-linguagem.html { background-color: var(--cor-html); color: white; }
+.botao-linguagem.css { background-color: var(--cor-css); color: white; }
+.botao-linguagem.js { background-color: var(--cor-js); color: black; }
+
+
+/* --- LAYOUT GERAL --- */
+.cabecalho { background-color: var(--cor-primaria); color: white; padding: 20px 40px; display: flex; flex-direction: column; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); }
+.titulo-principal { font-size: 2rem; font-weight: bold; margin-bottom: 15px; text-align: center; }
+.navegacao { width: 100%; border-top: 1px solid rgba(255, 255, 255, 0.3); padding-top: 10px; }
+.lista-menu { list-style: none; display: flex; justify-content: flex-start; gap: 40px; }
+
+.conteudo-principal { max-width: 1400px; margin: 0 auto; padding: 40px 20px; }
+.secao, .rodape { padding: 50px 40px; margin-bottom: 40px; border-radius: 12px; border: 2px dashed #ddd; }
+.titulo-secao { font-size: 2.8rem; color: var(--cor-secundaria); margin-bottom: 25px; text-align: center; }
+.paragrafo-secao { font-size: 1.2rem; max-width: 900px; margin: 0 auto 40px auto; }
+
+/* --- CARTÕES --- */
+.cartoes-container { display: flex; justify-content: center; gap: 30px; margin-top: 30px; flex-wrap: wrap; }
+.cartao { 
+    position: relative; 
+    width: 300px;
+    height: 300px; 
+    /* ... outros estilos ... */
+}
+
+/* --- RODAPÉ E BOTÃO RESET --- */
+.rodape { 
+    background-color: var(--cor-texto-escuro); 
+    color: white; 
+    text-align: left; 
+    padding: 40px; 
+    font-size: 1rem; 
+    margin-bottom: 0; 
+    border: none; 
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+}
+.reset-container {
+    margin-left: auto;
+}
+
+/* --- FEEDBACK VISUAL --- */
+.elemento-aula-item.concluido, .cartao.concluido {
+    border-left: 5px solid var(--cor-sucesso);
+    padding-left: 5px;
+    background-color: rgba(52, 168, 83, 0.05); 
+}
+
+/* --- MODAL E AUTOCHECK --- */
+.modal {
+    position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); 
+    z-index: 1000; border: none; padding: 0; border-radius: 12px;
+    max-width: 600px; width: 90%; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+.modal-conteudo {
+    padding: 25px;
+    text-align: center;
+}
+#modal-instrucao-texto {
+    font-size: 1.1rem; line-height: 1.8;
+    background-color: var(--cor-fundo-claro);
+    padding: 15px; border-radius: 5px;
+    border-left: 4px solid var(--cor-secundaria);
+    text-align: left;
+}
+.botao-concluido-oculto { display: none; }
+.mensagem-autocheck-alerta { color: var(--cor-alerta); margin-top: 15px; font-weight: bold; }
+.mensagem-autocheck-sucesso { color: var(--cor-sucesso); margin-top: 15px; font-weight: bold; }
+.mensagem-autocheck-oculta { display: none; }
